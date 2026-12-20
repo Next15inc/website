@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Next15 Inc</title>
-<meta name="claude:search" content="Company website for Next15 Inc, a dealership consulting and software firm. Minimal white and blue layout with a large headline, a phone mockup of a dealer loyalty app, consulting and software services, an about section and a contact email.">
+<meta name="claude:search" content="Company website for Next15 Inc, a dealership consulting and software firm. Minimal white and navy layout with a large headline, a phone mockup of a dealer loyalty app, consulting services, a loyalty app and a sales to finance menu system in development, an about section and a contact email.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Next15 Inc">
@@ -118,7 +118,7 @@ nav .cta:hover{border-color:var(--ink)}
     </div>
     <div>
       <h2>Software</h2>
-      <p class="lead">A customer loyalty app under your store's name, with a portal for your staff. Launching with our first dealers in 2027.</p>
+      <p class="lead">Two products built from the desk up: a loyalty app that brings customers back, and a menu system that carries every deal from the sales desk to the finance office.</p>
       <dl id="s-list"></dl>
     </div>
   </div>
@@ -129,20 +129,21 @@ nav .cta:hover{border-color:var(--ink)}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,112px)}
 .about h2{font-size:clamp(28px,3.4vw,40px)}
 .about p{margin:0 0 16px;color:var(--soft);max-width:34em}
-.meta{display:flex;flex-wrap:wrap;gap:40px;margin-top:28px}
+.meta{display:flex;flex-wrap:wrap;gap:20px 36px;margin-top:28px}
 .meta strong{display:block;font-family:var(--disp);font-weight:600;font-stretch:104%;font-size:28px;letter-spacing:-.02em}
 .meta span{font-size:14px;color:var(--soft)}
 @media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
 </style>
 <section class="about" id="about">
   <div class="wrap">
-    <h2>Founded by a dealership finance executive.</h2>
+    <h2>Built on 21 years in the car business.</h2>
     <div>
-      <p>Next15 started in 2021 as a consulting firm for dealership finance and compliance. Our loyalty app grew out of that work: dealers spend heavily to win a customer, then lose touch after delivery.</p>
-      <p>We build tools that keep that customer coming back to the same store.</p>
+      <p>Next15 was founded in 2021 by a dealership finance executive with 21 years in automotive and 30 years in sales and customer service.</p>
+      <p>We started as a consulting firm for dealership finance and compliance. Our software grew out of that work: dealers spend heavily to win a customer, then lose touch after delivery, and deals lose details as they move from the sales desk to the finance office. We build tools that fix both.</p>
       <div class="meta">
-        <div><strong>2021</strong><span>Founded</span></div>
-        <div><strong>Queens, NY</strong><span>Based in</span></div>
+        <div><strong>21 years</strong><span>In automotive</span></div>
+        <div><strong>30 years</strong><span>In sales and customer service</span></div>
+        <div><strong>2021</strong><span>Founded in Queens, NY</span></div>
       </div>
     </div>
   </div>
@@ -177,10 +178,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
     ["Vendor reviews", "A second opinion on DMS, menu and other agreements before you sign."]
   ];
   const software = [
-    ["Rewards", "Customers earn points on purchases and service."],
-    ["Service and recalls", "Reminders and one tap booking on their phone."],
-    ["Referrals and offers", "Customers share your store; you send offers when you choose."],
-    ["Staff portal", "Scan member codes, confirm appointments and see results."]
+    ["Loyalty app, launching 2027", "An app under your store's name with rewards, service and recall reminders, referrals and offers, plus a staff portal."],
+    ["Sales to finance menu, in development", "One menu that starts at the sales desk and ends in the finance office. Accessories and products are shown the same way to every customer, and nothing gets lost between departments."],
+    ["Full transparency", "Every option offered and every choice made is recorded, so customers, managers and lenders see the same deal."],
+    ["Less clutter", "One flow replaces the paper menus, spreadsheets and retyping between the desk and F&I."]
   ];
   const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const row = ([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`;
